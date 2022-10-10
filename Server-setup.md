@@ -1,4 +1,4 @@
-Sourse: https://www.howtoforge.com/how-to-install-matrix-synapse-chat-on-ubuntu-22-04/
+Source: https://www.howtoforge.com/how-to-install-matrix-synapse-chat-on-ubuntu-22-04/
 
 # Setup server
 
