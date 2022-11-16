@@ -4,7 +4,8 @@ Source: https://www.howtoforge.com/how-to-install-matrix-synapse-chat-on-ubuntu-
 
 To set up Matrix server you can use this tutorial. The tutorial only covers VM VirtualBox, since this is the thing I used.
 
-The configured virtual machine that can be set up can be downloaded here (almost 7GB): 
+The configured virtual machine that can be set up can be downloaded here (almost 7GB):
+ 
 https://1drv.ms/u/s!Ah--kYm75uZXhMAQPuuTHdDGP_8h4A
 
 After downloading the OVA, add machine to the VB through **Import appliance**:
