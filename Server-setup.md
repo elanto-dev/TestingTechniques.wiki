@@ -38,3 +38,5 @@ Now you should be able to reach your server from your VM. Open the browser and t
 ![image](https://user-images.githubusercontent.com/49846331/194868596-727038ab-a221-4ce3-92d7-02a1591f2ef1.png)
 
 Now you can launch any of the matrix clients (e.g. https://app.element.io/). At the login page, where you are suggested to select home server, press edit and add your home server address (e.g. https://192.168.0.120:443) and now you can log in with username _matrixadmin_ and password _admin_. 
+
+When using the python script make sure to update the `server_ip` in the  `constants.py` with the ip address of the virtual machine.
